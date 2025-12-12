@@ -1,0 +1,10 @@
+^D:\VISUAL_STUDIO\VSCODE\TEST2\BUILD\CMAKEFILES\BFF79BAC206E24DDE975E11BB5F0636D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\Microsoft Visual Studio\2022\Community\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin\cmake.exe" -SD:/Visual_Studio/VsCode/test2 -BD:/Visual_Studio/VsCode/test2/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file D:/Visual_Studio/VsCode/test2/build/test.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

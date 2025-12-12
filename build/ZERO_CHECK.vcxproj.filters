@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="D:\Visual_Studio\VsCode\test2\build\CMakeFiles\bff79bac206e24dde975e11bb5f0636d\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{9E0DE87D-4701-3B28-9BBF-8F0D7614F74E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
